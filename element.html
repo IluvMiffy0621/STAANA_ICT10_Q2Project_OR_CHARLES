@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Non-Metal Elements | Student Showcase 2026</title>
+  <link rel="stylesheet" href="./style.css">
+  <link rel="stylesheet" href="https://pyscript.net/releases/2026.7.1/core.css">
+  <script type="module" src="https://pyscript.net/releases/2026.7.1/core.js"></script>
+</head>
+<body>
+  <!-- Navigation shared by all pages -->
+  <nav>
+        <a href="index.html">Home</a>
+        <a href="element.html" class="active" aria-current="page">Element Checker</a>
+        <a href="members.html">Club Members</a>
+        <a href="creator.html">Meet the Creator</a>
+  </nav>
+
+  <header>
+    <h1>Non-Metal Elements</h1>
+    <p>Periodic table information finder</p>
+  </header>
+
+  <main>
+    <div class="card">
+      <label for="element-name">Element symbol (H, O, Cl, Ne, Xe)</label>
+      <input type="text" id="element-name" placeholder="e.g. Rn" autocomplete="off">
+      <button id="element-button" type="button" disabled>Check details</button>
+      <div id="result" aria-live="polite">Your result will appear here.</div>
+    </div>
+  </main>
+
+  <footer>Student Showcase 2026, by Jaci Or</footer>
+  <!-- Python logic -->
+  <script type="py" src="./element.py"></script>
+</body>
+</html>

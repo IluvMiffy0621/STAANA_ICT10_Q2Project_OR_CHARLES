@@ -1,0 +1,35 @@
+/* Shared design for all four pages */
+* { box-sizing: border-box; }
+body { margin: 0; min-height: 100vh; display: flex; flex-direction: column;
+  font-family: "Segoe UI", system-ui, sans-serif; color: #12233f; background: #f4f8ff; }
+nav { display: flex; flex-wrap: wrap; justify-content: center; gap: .4rem; padding: .7rem; background: #0b2a5b; }
+nav a { color: #fff; text-decoration: none; padding: .5rem .8rem; border-radius: 8px; }
+nav a:hover, nav a.active { background: #1f5fd1; }
+header { padding: 2rem 1rem; text-align: center; color: #fff; background: linear-gradient(135deg, #0b2a5b, #1f5fd1); }
+h1 { margin: 0; }
+h2 { font-size: 1.1rem; margin-bottom: .2rem; }
+main { flex: 1; width: 100%; max-width: 440px; margin: 0 auto; padding: 2rem 1rem; }
+.card { padding: 1.6rem; background: #fff; border: 1px solid #d3e2ff; border-radius: 14px; }
+label { display: block; margin-bottom: .35rem; font-weight: 600; color: #5b6b85; }
+input { width: 100%; margin-bottom: 1.1rem; padding: .7rem .85rem; font-size: 1rem;
+  background: #f4f8ff; border: 1px solid #c4d6f7; border-radius: 8px; }
+button { width: 100%; padding: .8rem; font-size: 1rem; font-weight: 600; color: #fff;
+  background: #1f5fd1; border: 0; border-radius: 8px; cursor: pointer; }
+button:disabled { opacity: .5; cursor: wait; }
+#result { margin-top: 1.4rem; padding: 1rem 1.2rem; background: #e6efff; border-radius: 10px; }
+.row { display: flex; justify-content: space-between; padding: .4rem 0; }
+blockquote { margin: .5rem 0; font-style: italic; }
+footer { padding: 1rem; text-align: center; font-size: .8rem; color: #fff; background: #0b2a5b; }
+
+/* Light blue and dark blue theme */
+body { color: #0b2a5b; background: #cfe8ff; }
+nav, footer { background: #0b2a5b; }
+nav a:hover, nav a.active { color: #0b2a5b; background: #9fd3ff; }
+header { color: #0b2a5b; background: #9fd3ff; border-bottom: 6px solid #0b2a5b; }
+.card { border: 2px solid #0b2a5b; border-top-width: 10px; }
+h2, label { color: #0b2a5b; }
+input { background: #eef7ff; border-color: #5aa9e6; }
+button { background: #0b2a5b; }
+button:hover { background: #174ba3; }
+a:focus-visible, button:focus-visible, input:focus-visible { outline: 3px solid #1f6fd1; outline-offset: 2px; }
+#result { background: #dceeff; border-left: 6px solid #0b2a5b; }

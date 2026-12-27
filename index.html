@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ICT Club Checker | Student Showcase 2026</title>
+  <link rel="stylesheet" href="./style.css">
+  <link rel="stylesheet" href="https://pyscript.net/releases/2026.7.1/core.css">
+  <script type="module" src="https://pyscript.net/releases/2026.7.1/core.js"></script>
+</head>
+<body>
+  <!-- Navigation shared by all pages -->
+  <nav>
+        <a href="index.html" class="active" aria-current="page">Home</a>
+        <a href="element.html">Element Checker</a>
+        <a href="members.html">Club Members</a>
+        <a href="creator.html">Meet the Creator</a>
+  </nav>
+
+  <header>
+    <h1>ICT Club Checker</h1>
+    <p>Candidate verification system</p>
+  </header>
+
+  <main>
+    <div class="card">
+      <label for="first-name">First name</label>
+      <input type="text" id="first-name" placeholder="Carlo" autocomplete="off">
+      <label for="last-name">Last name</label>
+      <input type="text" id="last-name" placeholder="Villanueva" autocomplete="off">
+      <button id="check-button" type="button" disabled>Check</button>
+      <div id="result" aria-live="polite">Enter your name to see if you made the list.</div>
+    </div>
+  </main>
+
+  <footer>Student Showcase 2026, by Jaci Or</footer>
+  <!-- Python logic -->
+  <script type="py" src="./main.py"></script>
+</body>
+</html>
